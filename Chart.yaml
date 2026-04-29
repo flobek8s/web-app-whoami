@@ -2,5 +2,5 @@ apiVersion: v2
 name: whoami
 description: Whoami Web App
 type: application
-version: 1.11.0
+version: 1.12.0
 appVersion: v1.11
